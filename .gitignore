@@ -1,0 +1,16 @@
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets/private
+*.pem
+*.key
+.env
+.credentials
